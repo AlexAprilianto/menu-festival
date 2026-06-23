@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AsianAmerican Food Festival</title>
+    <meta
+      name="description"
+      content="AsianAmerican Food Festival — Coba Sekarang! Takoyaki, Brownies, dan Thai Tea."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              festival: {
+                maroon: "#8B0000",
+                "maroon-dark": "#6B0000",
+                gold: "#D4AF37",
+                "gold-light": "#F5D76E",
+              },
+            },
+            fontFamily: {
+              display: ["Georgia", "Times New Roman", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .order-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        width: 100%;
+        border-radius: 9999px;
+        background-color: #F5D76E;
+        padding: 0.75rem 1.25rem;
+        font-size: 0.875rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #4A0000;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+        transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      .order-btn:hover {
+        background-color: #D4AF37;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      }
+      .order-btn:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 2px;
+      }
+      .card-link {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .card-link:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      }
+      .card-link:focus-visible {
+        outline: 3px solid #D4AF37;
+        outline-offset: 4px;
+      }
+      .gold-divider {
+        background: linear-gradient(
+          90deg,
+          transparent,
+          #D4AF37 20%,
+          #F5D76E 50%,
+          #D4AF37 80%,
+          transparent
+        );
+        height: 2px;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-festival-maroon text-white antialiased">
+    <!-- Hero -->
+    <header class="relative overflow-hidden">
+      <div
+        class="pointer-events-none absolute inset-0 opacity-20"
+        aria-hidden="true"
+        style="
+          background-image: radial-gradient(
+              circle at 15% 20%,
+              #D4AF37 0%,
+              transparent 40%
+            ),
+            radial-gradient(
+              circle at 85% 80%,
+              #F5D76E 0%,
+              transparent 35%
+            );
+        "
+      ></div>
+      <div
+        class="pointer-events-none absolute -top-10 left-0 right-0 h-24 opacity-30"
+        aria-hidden="true"
+        style="
+          background: repeating-linear-gradient(
+            90deg,
+            #B22222 0px,
+            #B22222 18px,
+            transparent 18px,
+            transparent 36px
+          );
+        "
+      ></div>
+
+      <div class="relative mx-auto max-w-6xl px-6 py-16 text-center sm:py-20 md:py-24">
+        <div class="mb-6 flex justify-center">
+          <img
+            src="assets/bendera.png"
+            alt="Flags"
+            class="h-auto w-48 object-contain"
+          />
+        </div>
+        <p
+          class="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-festival-gold-light sm:text-sm"
+        >
+          Menu Spesial
+        </p>
+        <h1
+          class="font-display text-3xl font-bold leading-tight tracking-wide sm:text-4xl md:text-5xl lg:text-6xl"
+        >
+          AsianAmerican Food Festival
+        </h1>
+        <div class="mx-auto my-6 max-w-xs gold-divider sm:max-w-md"></div>
+        <p
+          class="text-4xl font-extrabold uppercase tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
+        >
+          Coba Sekarang
+        </p>
+        <p class="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-white/80 sm:text-base">
+          Nikmati cita rasa Asia dan Amerika dalam satu festival kuliner —
+          pilih menu favoritmu di bawah.
+        </p>
+      </div>
+    </header>
+
+    <!-- Menu Grid -->
+    <main class="relative mx-auto max-w-6xl px-6 pb-20">
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Takoyaki -->
+        <a
+          href="detail.html?menu=takoyaki"
+          class="card-link group flex flex-col overflow-hidden rounded-2xl border-2 border-festival-gold/40 bg-festival-maroon-dark shadow-lg"
+        >
+          <div class="w-full overflow-hidden">
+            <img
+              src="assets/poster-menu-utama.png"
+              alt="Takoyaki"
+              class="h-48 w-full object-cover"
+              style="object-position: 50% 15%;"
+            />
+          </div>
+          <div class="flex flex-1 flex-col gap-2 p-5 sm:p-6">
+            <div class="flex items-baseline justify-between gap-2">
+              <h2 class="text-xl font-bold text-festival-gold-light sm:text-2xl">
+                Takoyaki
+              </h2>
+              <span
+                class="shrink-0 rounded-full bg-festival-gold px-3 py-1 text-sm font-bold text-festival-maroon-dark"
+              >
+                10K
+              </span>
+            </div>
+            <p class="text-sm leading-relaxed text-white/85">
+              Bola-bola adonan kecil gurih yang berisi gurita kenyal dengan saus
+              yang kaya akan rasa
+            </p>
+            <span
+              class="mt-auto pt-3 text-xs font-semibold uppercase tracking-wider text-festival-gold group-hover:underline"
+            >
+              Lihat detail &rarr;
+            </span>
+          </div>
+        </a>
+
+        <!-- Brownies -->
+        <a
+          href="detail.html?menu=brownies"
+          class="card-link group flex flex-col overflow-hidden rounded-2xl border-2 border-festival-gold/40 bg-festival-maroon-dark shadow-lg"
+        >
+          <div class="w-full overflow-hidden">
+            <img
+              src="assets/poster-menu-utama.png"
+              alt="Brownies"
+              class="h-48 w-full object-cover"
+              style="object-position: 75% 50%;"
+            />
+          </div>
+          <div class="flex flex-1 flex-col gap-2 p-5 sm:p-6">
+            <div class="flex items-baseline justify-between gap-2">
+              <h2 class="text-xl font-bold text-festival-gold-light sm:text-2xl">
+                Brownies
+              </h2>
+              <span
+                class="shrink-0 rounded-full bg-festival-gold px-3 py-1 text-sm font-bold text-festival-maroon-dark"
+              >
+                5K
+              </span>
+            </div>
+            <p class="text-sm leading-relaxed text-white/85">
+              Kue yang lezat dengan perpaduan rasa dari coklat yang lumer, keju
+              yang gurih nagih, juga biskuit yang renyah dan manis
+            </p>
+            <span
+              class="mt-auto pt-3 text-xs font-semibold uppercase tracking-wider text-festival-gold group-hover:underline"
+            >
+              Lihat detail &rarr;
+            </span>
+          </div>
+        </a>
+
+        <!-- Thai Tea -->
+        <a
+          href="detail.html?menu=thaitea"
+          class="card-link group flex flex-col overflow-hidden rounded-2xl border-2 border-festival-gold/40 bg-festival-maroon-dark shadow-lg sm:col-span-2 sm:max-w-md sm:justify-self-center lg:col-span-1 lg:max-w-none lg:justify-self-auto"
+        >
+          <div class="w-full overflow-hidden">
+            <img
+              src="assets/poster-menu-utama.png"
+              alt="Thai Tea"
+              class="h-48 w-full object-cover"
+              style="object-position: 35% 85%;"
+            />
+          </div>
+          <div class="flex flex-1 flex-col gap-2 p-5 sm:p-6">
+            <div class="flex items-baseline justify-between gap-2">
+              <h2 class="text-xl font-bold text-festival-gold-light sm:text-2xl">
+                Thai Tea
+              </h2>
+              <span
+                class="shrink-0 rounded-full bg-festival-gold px-3 py-1 text-sm font-bold text-festival-maroon-dark"
+              >
+                7K
+              </span>
+            </div>
+            <p class="text-sm leading-relaxed text-white/85">
+              Perpaduan formula teh dan susu yang pas menghasilkan tekstur yang
+              super smooth dengan aroma khas Thailand yang tipis-tipis. Pas banget
+              buat nemenin santai siang tanpa bikin kantong bolong!
+            </p>
+            <span
+              class="mt-auto pt-3 text-xs font-semibold uppercase tracking-wider text-festival-gold group-hover:underline"
+            >
+              Lihat detail &rarr;
+            </span>
+          </div>
+        </a>
+      </div>
+    </main>
+
+    <footer class="border-t border-festival-gold/20 py-8 text-center">
+      <p class="text-xs tracking-widest text-white/50 uppercase">
+        AsianAmerican Food Festival &copy; 2026
+      </p>
+    </footer>
+  </body>
+</html>
